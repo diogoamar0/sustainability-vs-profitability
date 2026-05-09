@@ -2,7 +2,7 @@
 
 This repository contains an academic essay that analyzes whether modern businesses can achieve environmental and social sustainability without sacrificing financial performance.
 
-## 📝 Abstract
+## Abstract
 The essay challenges the traditional Milton Friedman view that a company's only responsibility is to its shareholders. Through technical, economic, and social perspectives, it explores how innovation and green governance can lead to long-term value creation.
 
 ## Key Case Studies
